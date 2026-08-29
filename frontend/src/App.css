@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.container {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+h1 {
+  margin-bottom: 40px;
+}
+
+.card,
+.warning-card {
+  width: 350px;
+  margin: 20px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.cpu-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.cpu-value {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.status-badge {
+  padding: 7px 14px;
+  border-radius: 20px;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.status-badge.ok {
+  background: green;
+}
+
+.status-badge.warning {
+  background: red;
+}
+
+.status-badge.Connecting\.\.\.,
+.status-badge.Disconnected {
+  background: gray;
+}
+
+.warning-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.warning-card li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.warning-card li:last-child {
+  border-bottom: none;
+}
+
+.warning-value {
+  font-weight: bold;
+}
+
+.no-warning {
+  color: gray;
+}
